@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#111111"/>
+  <rect x="16" y="16" width="368" height="368" fill="none" stroke="#c9a227" stroke-width="2"/>
+  <text x="200" y="190" font-family="Oswald, Arial, sans-serif" font-weight="700" font-size="34" fill="#c9a227" text-anchor="middle">TRAJADO</text>
+  <text x="200" y="228" font-family="Oswald, Arial, sans-serif" font-weight="700" font-size="34" fill="#c9a227" text-anchor="middle">DE GRIFE</text>
+  <text x="200" y="270" font-family="Inter, Arial, sans-serif" font-weight="500" font-size="16" fill="#f7f7f5" text-anchor="middle">Foto real em breve</text>
+</svg>
